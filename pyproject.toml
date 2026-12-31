@@ -1,0 +1,25 @@
+[project]
+name = "regexstall"
+version = "0.1.0"
+description = "Find the regular expressions that can freeze a Python program"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = []
+
+[project.scripts]
+regexstall = "regexstall.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/regexstall"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

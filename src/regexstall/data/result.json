@@ -1,0 +1,18 @@
+{
+ "patterns": 1500,
+ "slow_by_either": 212,
+ "regexstall": 177,
+ "other_attacker": 165,
+ "other_found_and_regexstall_too": 130,
+ "missed_by_regexstall": 35,
+ "missed_but_warned": 35,
+ "weak_spot_flags": 654,
+ "weak_spot_flags_slow": 212,
+ "nested_rule_flags": 26,
+ "nested_rule_flags_slow": 10,
+ "nested_rule_found_of_other": 9,
+ "unread": 6,
+ "explodes": 6,
+ "slow_at_100_characters": 8,
+ "median_seconds_per_pattern": 0.0
+}
